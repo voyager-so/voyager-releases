@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
-  "generatedAt": "2026-12-02T10:17:30.397Z",
+  "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
+  "generatedAt": "2026-12-02T14:52:42.676Z",
   "entries": [
     {
       "revision": 1,
@@ -20,11 +20,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/ableton-live"
     },
@@ -45,11 +45,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/after-effects"
     },
@@ -70,11 +70,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "absorbedSkills": [
         "blender-previs-to-photoreal-style-transfer",
@@ -105,11 +105,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/brand-kit"
     },
@@ -130,11 +130,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/canvas"
     },
@@ -155,11 +155,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/capcut"
     },
@@ -180,11 +180,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/cinema-4d"
     },
@@ -205,11 +205,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/clip-review"
     },
@@ -230,11 +230,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/comfyui"
     },
@@ -255,11 +255,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/composition-review"
     },
@@ -280,11 +280,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/computer-use"
     },
@@ -305,11 +305,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/conversation-collaboration"
     },
@@ -330,11 +330,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/custom-connectors"
     },
@@ -355,11 +355,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/davinci-resolve"
     },
@@ -380,11 +380,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/demo-mac"
     },
@@ -405,24 +405,24 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/descript"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.12.1+2",
+      "minVoyagerVersion": "2026.12.2+3",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/edit-video/84872aa70a3b6944d44e2942a99fdbf5ff85d227f29affd15325fe29b00233e0.json",
-        "sha256": "84872aa70a3b6944d44e2942a99fdbf5ff85d227f29affd15325fe29b00233e0",
-        "length": 41522,
+        "target": "skills/edit-video/089dcdd1d38c5a4ff065d404b4e21266daa86b9a75f563ed38f2d2c840941333.json",
+        "sha256": "089dcdd1d38c5a4ff065d404b4e21266daa86b9a75f563ed38f2d2c840941333",
+        "length": 42478,
         "mediaType": "application/json"
       },
       "title": "edit-video",
@@ -430,11 +430,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/edit-video"
     },
@@ -455,11 +455,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/effectcraft"
     },
@@ -480,11 +480,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/fframes"
     },
@@ -505,11 +505,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/figma"
     },
@@ -530,11 +530,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/final-cut-pro"
     },
@@ -555,24 +555,24 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/frameio"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.11.27+1",
+      "minVoyagerVersion": "2026.12.2+3",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/gpu-machines/244b3278e52dc2eee54153e1af63129cc4e53c8719d0221a594e0b14bb53f835.json",
-        "sha256": "244b3278e52dc2eee54153e1af63129cc4e53c8719d0221a594e0b14bb53f835",
-        "length": 159522,
+        "target": "skills/gpu-machines/b2c9777d7d074a3d77cc174533e5b495541707b40499ae04d24f0c61670215b6.json",
+        "sha256": "b2c9777d7d074a3d77cc174533e5b495541707b40499ae04d24f0c61670215b6",
+        "length": 159724,
         "mediaType": "application/json"
       },
       "title": "gpu-machines",
@@ -580,11 +580,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/gpu-machines"
     },
@@ -605,11 +605,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/houdini"
     },
@@ -630,11 +630,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/hum-to-music"
     },
@@ -655,11 +655,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/hyperframes"
     },
@@ -680,11 +680,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/illustrator"
     },
@@ -705,11 +705,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/instagram-edits"
     },
@@ -730,11 +730,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/library-brand"
     },
@@ -755,24 +755,24 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/lightcraft"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.11.30+2",
+      "minVoyagerVersion": "2026.12.2+3",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/make-ai-video/d7ba7dd39e0fe7f37570adfc8aaa36ffc4f06dc4781dd0e8fb5b47a5864888ae.json",
-        "sha256": "d7ba7dd39e0fe7f37570adfc8aaa36ffc4f06dc4781dd0e8fb5b47a5864888ae",
-        "length": 64430,
+        "target": "skills/make-ai-video/5e1954c19db5aecbd4772592a6a461af3787d1d87ec3c45297160c7d05b21323.json",
+        "sha256": "5e1954c19db5aecbd4772592a6a461af3787d1d87ec3c45297160c7d05b21323",
+        "length": 64517,
         "mediaType": "application/json"
       },
       "title": "make-ai-video",
@@ -780,12 +780,15 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
+      "absorbedSkills": [
+        "choose-media-model"
+      ],
       "id": "skills/make-ai-video"
     },
     {
@@ -805,11 +808,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "absorbedSkills": [
         "talking-character-launch-video"
@@ -833,24 +836,24 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/make-deck"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.11.26",
+      "minVoyagerVersion": "2026.12.2+3",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/make-game/f426f982d53bfb9436fe3a7072e043257084959ddc8bb643e6a9b148d98cbf86.json",
-        "sha256": "f426f982d53bfb9436fe3a7072e043257084959ddc8bb643e6a9b148d98cbf86",
-        "length": 19537,
+        "target": "skills/make-game/2739ec859aee4f30ec262e59b9eb0d6624a5d428f8b111e03d39bbb901117faf.json",
+        "sha256": "2739ec859aee4f30ec262e59b9eb0d6624a5d428f8b111e03d39bbb901117faf",
+        "length": 20121,
         "mediaType": "application/json"
       },
       "title": "make-game",
@@ -858,12 +861,16 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
+      "absorbedSkills": [
+        "make-web-game",
+        "make-x-game"
+      ],
       "id": "skills/make-game"
     },
     {
@@ -883,11 +890,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "absorbedSkills": [
         "choose-media-model"
@@ -896,14 +903,14 @@
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.11.30+1",
+      "minVoyagerVersion": "2026.12.2+3",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/make-motion-graphics/7921607ce25f516cef4b7e362bc21b5aefb277bc191af12e5ad1405c2b6f289e.json",
-        "sha256": "7921607ce25f516cef4b7e362bc21b5aefb277bc191af12e5ad1405c2b6f289e",
-        "length": 20785,
+        "target": "skills/make-motion-graphics/9d3fe71a304aaaefb356326d3aa6e01de096b99f8fc42ae4a33f0819b5e4b16d.json",
+        "sha256": "9d3fe71a304aaaefb356326d3aa6e01de096b99f8fc42ae4a33f0819b5e4b16d",
+        "length": 21698,
         "mediaType": "application/json"
       },
       "title": "make-motion-graphics",
@@ -911,11 +918,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/make-motion-graphics"
     },
@@ -936,11 +943,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "absorbedSkills": [
         "critique-track",
@@ -966,11 +973,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/make-product-demo"
     },
@@ -991,11 +998,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/make-social-loop"
     },
@@ -1016,11 +1023,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "absorbedSkills": [
         "choose-media-model"
@@ -1044,11 +1051,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/make-static-graphic"
     },
@@ -1069,11 +1076,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/manim"
     },
@@ -1094,11 +1101,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/mini-flows"
     },
@@ -1119,11 +1126,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/mirage-tesseract"
     },
@@ -1144,11 +1151,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/obs-studio"
     },
@@ -1169,11 +1176,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/photocraft"
     },
@@ -1194,11 +1201,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/photoshop"
     },
@@ -1219,11 +1226,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/pixellab"
     },
@@ -1244,24 +1251,24 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/premiere-pro"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.27+1",
+      "minVoyagerVersion": "2026.12.2+3",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/publish-game/5bf72ba2b2dc433d7723dc67ae8b6c313d3a66f0dd482e1f4e5c5f8b14dae847.json",
-        "sha256": "5bf72ba2b2dc433d7723dc67ae8b6c313d3a66f0dd482e1f4e5c5f8b14dae847",
-        "length": 6584,
+        "target": "skills/publish-game/864f70d8ee78a4ed8dc40ba8728bf0bd149adc5f4d1aa76b25594cd2996b6214.json",
+        "sha256": "864f70d8ee78a4ed8dc40ba8728bf0bd149adc5f4d1aa76b25594cd2996b6214",
+        "length": 7053,
         "mediaType": "application/json"
       },
       "title": "publish-game",
@@ -1269,12 +1276,15 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
+      "absorbedSkills": [
+        "publish-to-itch"
+      ],
       "id": "skills/publish-game"
     },
     {
@@ -1294,11 +1304,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/publish-video"
     },
@@ -1319,11 +1329,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/reaper"
     },
@@ -1344,11 +1354,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/remotion"
     },
@@ -1369,11 +1379,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/roblox-studio"
     },
@@ -1394,11 +1404,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/room-to-video"
     },
@@ -1419,11 +1429,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/sample-voice"
     },
@@ -1444,11 +1454,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/screen-capture"
     },
@@ -1469,11 +1479,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/unity-engine"
     },
@@ -1494,11 +1504,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/unreal-engine"
     },
@@ -1519,11 +1529,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/vectorcraft"
     },
@@ -1544,11 +1554,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/video-styles"
     },
@@ -1569,11 +1579,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/vmo"
     },
@@ -1594,11 +1604,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "absorbedSkills": [
         "choose-media-model"
@@ -1622,11 +1632,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/voyager-setup"
     },
@@ -1647,11 +1657,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "d0e0e80518225de7a3e421dd24673de6a0edb5de",
+      "sourceCommit": "9ad63471408de68d4fd0f32c94df529d34b53512",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-02T10:17:30.397Z",
+      "publishedAt": "2026-12-02T14:52:42.676Z",
       "kind": "skill",
       "id": "skills/widgets"
     }

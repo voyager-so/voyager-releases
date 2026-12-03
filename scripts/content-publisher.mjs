@@ -3,6 +3,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { pathToFileURL } from 'node:url';
+import { parsePqSigningKey, signPqCatalog } from './content-pq.mjs';
 import { PUBLIC_KEY, KEY_ID } from './content-public-key.mjs';
 import { Schema } from 'effect';
 import { ContentCatalog, ContentRevision } from './content-schema.mjs';
@@ -18,11 +19,12 @@ const same = (left, right) => JSON.stringify(left) === JSON.stringify(right);
 function signingBytes(namespace, keyId, payload) {
   return Buffer.concat([Buffer.from(`voyager-content:v1:${namespace}:${keyId}\0`), payload]);
 }
-export function signCatalog(catalog, namespace, privateKey, keyId = KEY_ID) {
+export function signCatalog(catalog, namespace, privateKey, keyId = KEY_ID, pqKey) {
   const payload = Buffer.from(JSON.stringify(catalog));
   if (payload.length > MAX_BYTES / 2) throw new Error('Catalog too large.');
   return { schemaVersion: 1, keyId, payload: payload.toString('base64'),
-    signature: sign(null, signingBytes(namespace, keyId, payload), privateKey).toString('base64') };
+    signature: sign(null, signingBytes(namespace, keyId, payload), privateKey).toString('base64'),
+    ...(pqKey ? { pqSignatures: signPqCatalog(signingBytes(namespace, keyId, payload), pqKey) } : {}) };
 }
 export function verifyCatalog(envelope, namespace, publicKey = PUBLIC_KEY, keyId = KEY_ID) {
   if (envelope.schemaVersion !== 1 || envelope.keyId !== keyId || typeof envelope.payload !== 'string' || typeof envelope.signature !== 'string') throw new Error('Unsupported catalog envelope.');
@@ -127,6 +129,7 @@ export function updateCatalog(previous, namespace, input) {
     publishedAt: input.now, expiresAt: new Date(Date.parse(input.now) + 7*24*60*60*1000).toISOString(), entries, releases, revoked }, namespace);
 }
 export async function publishContent(options, trust = { publicKey: PUBLIC_KEY, keyId: KEY_ID }) {
+  const pqKey = parsePqSigningKey(options.pqPrivateKey);
   const key = createPrivateKey(options.privateKey);
   if (key.asymmetricKeyType !== 'ed25519' || createPublicKey(key).export({ type:'spki', format:'pem' }) !== trust.publicKey) throw new Error('Signing key does not match the pinned production public key.');
   const root = join(options.root, 'content/v1');
@@ -170,7 +173,7 @@ export async function publishContent(options, trust = { publicKey: PUBLIC_KEY, k
       ? await recommendationsFor(updated, previous?.recommendations, { featured: JSON.parse(await readOptional(join(options.root, 'content/featured.json')) ?? '[]'), embed: options.action === 'refresh' ? options.embed : undefined })
       : undefined;
     const next = recommendations ? requireCatalog({ ...updated, recommendations }, namespace) : updated;
-    planned.push({ namespace, catalog:next, envelope:signCatalog(next, namespace, key, trust.keyId) });
+    planned.push({ namespace, catalog:next, envelope:signCatalog(next, namespace, key, trust.keyId, pqKey) });
   }
   if (options.action === 'promote') requireStableDependencies(planned.map(item => item.catalog), options.refs);
   // Both namespaces validate before either pointer is written; Git publishes all files in one commit.
@@ -187,5 +190,5 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const { values } = parseArgs({ options: { action: {type:'string',default:'refresh'}, refs:{type:'string'}, evidence:{type:'string'}, reason:{type:'string'}, override:{type:'string'}, techniques:{type:'string'} } });
   if (!['refresh','promote','revoke'].includes(values.action)) throw new Error('Unknown action.');
   if (values.techniques && values.techniques !== 'https://voyager.so/techniques/export.json') throw new Error('Only the reviewed website export is accepted.');
-  console.log(JSON.stringify(await publishContent({ root: process.cwd(), privateKey: process.env.VOYAGER_CONTENT_SIGNING_KEY, action: values.action, refs: values.refs?.split(',').filter(Boolean), evidence: values.evidence, reason: values.reason, override: values.override, techniquesUrl: values.techniques, embed: process.env.OPENAI_API_KEY ? openAIEmbedder(process.env.OPENAI_API_KEY) : undefined })));
+  console.log(JSON.stringify(await publishContent({ root: process.cwd(), privateKey: process.env.VOYAGER_CONTENT_SIGNING_KEY, pqPrivateKey: process.env.VOYAGER_CONTENT_ML_DSA_KEY, action: values.action, refs: values.refs?.split(',').filter(Boolean), evidence: values.evidence, reason: values.reason, override: values.override, techniquesUrl: values.techniques, embed: process.env.OPENAI_API_KEY ? openAIEmbedder(process.env.OPENAI_API_KEY) : undefined })));
 }

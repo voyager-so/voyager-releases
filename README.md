@@ -78,3 +78,35 @@ written. Every promoted technique's required dependencies and suggested skills m
 to one unrevoked stable skill set, including transitive revision bounds. Promote required
 skills in the same `refs` operation when needed. The observation-window override does not
 bypass dependency checks; failed promotions leave both catalog pointers unchanged.
+
+### ML-DSA catalog rollout
+
+Catalogs retain `schemaVersion: 1` and the original Ed25519 fields. When the optional
+`VOYAGER_CONTENT_ML_DSA_KEY` Actions secret is configured, both namespaces also receive
+`pqSignatures: [{alg: "ML-DSA-65", keyId, signature}]`. The signature is canonical base64
+of 3309 bytes, signing the same domain-separated message bytes as Ed25519, with FIPS 204
+context `voyager-content:ML-DSA-65:v1`. Native `node:crypto` on Node 24.22.3 performs signing.
+The secret is JSON `{keyId, privateKey}` with PKCS8 PEM private material. A missing/empty
+secret preserves Ed25519-only publishing; malformed nonempty secrets abort before writes.
+
+After coordinator approval, run this **once** on a trusted machine with Node 24.22.3 and
+GitHub secret-write access:
+
+```sh
+node scripts/content-keygen.mjs --store-github-secret
+```
+
+This replaces `VOYAGER_CONTENT_ML_DSA_KEY` in `voyager-so/voyager-releases` via
+`gh secret set` stdin. It never prints or writes private material to disk, suppresses child
+output, and prints only the public SPKI PEM and key ID after successful storage. Keep that
+public output for the reviewed `CONTENT_ML_DSA_KEYS` pin in video-editor's
+`apps/server/src/content/public-key.ts`. Do not run against production without approval.
+
+Merge compatible consumers and this optional publisher first. Provision the secret, then
+publish and verify dual signatures on **both skills and techniques** before shipping a build
+with the public key pinned. An empty consumer PQ trust map keeps legacy behavior; a nonempty
+map requires both Ed25519 and a trusted ML-DSA signature and rejects stripped extensions.
+Old consumers ignore the extension. Existing history is still authenticated by the publisher's
+Ed25519 verifier to permit bootstrap. Keep Ed25519 signatures throughout this rollout.
+Losing the PQ secret stops updates for enforcing clients; coordinate recovery or a reviewed
+key rotation rather than clearing the secret to restore publication.

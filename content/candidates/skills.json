@@ -1,81 +1,91 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
-  "generatedAt": "2026-12-10T22:52:56.723Z",
+  "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
+  "generatedAt": "2026-12-11T03:52:08.752Z",
   "entries": [
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.27+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/ableton-live/5d09cd459951cced4fd3296118e7d3123d588a7833ee0fbfc26e604c2899dc69.json",
-        "sha256": "5d09cd459951cced4fd3296118e7d3123d588a7833ee0fbfc26e604c2899dc69",
-        "length": 3090,
+        "target": "skills/ableton-live/3991a5613c5f545aed715f6a6f1b4696e3350b8c2c9e469fa7187d25c179ba1a.json",
+        "sha256": "3991a5613c5f545aed715f6a6f1b4696e3350b8c2c9e469fa7187d25c179ba1a",
+        "length": 3132,
         "mediaType": "application/json"
       },
       "title": "ableton-live",
-      "summary": ".",
+      "summary": "Edit, mix and bounce the open Ableton Live Set.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/ableton-live"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.29-nightly.20261028.14778",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/after-effects/31b1ad358ddd8daa8d6f827c6ace79be1ada31c1cb78f3921f1d742b23c6ac70.json",
-        "sha256": "31b1ad358ddd8daa8d6f827c6ace79be1ada31c1cb78f3921f1d742b23c6ac70",
-        "length": 2984,
+        "target": "skills/after-effects/7fbc75b7d0cabd53d781c1d4adf69db3635a1e29e70ffc81afb606beea37b9f1.json",
+        "sha256": "7fbc75b7d0cabd53d781c1d4adf69db3635a1e29e70ffc81afb606beea37b9f1",
+        "length": 3029,
         "mediaType": "application/json"
       },
       "title": "after-effects",
-      "summary": ".",
+      "summary": "Motion graphics and compositions in After Effects.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/after-effects"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.12.6+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/blender/c232825b10f43638c9278e374229d4573b3d25902b4c5d70ae74173b183e8da5.json",
-        "sha256": "c232825b10f43638c9278e374229d4573b3d25902b4c5d70ae74173b183e8da5",
-        "length": 638354,
+        "target": "skills/blender/31be0363a2c8117c62ad315d48ce54b47b4b7cd17cb3664e20ea5fe98202caad.json",
+        "sha256": "31be0363a2c8117c62ad315d48ce54b47b4b7cd17cb3664e20ea5fe98202caad",
+        "length": 641898,
         "mediaType": "application/json"
       },
       "title": "blender",
-      "summary": "Build, animate and render Blender scenes, including grey-box previs, marked proxies and coverage cameras; Voyager tools and delivery.",
+      "summary": "Build, animate and render Blender scenes: grey-box previs, proxies and coverage cameras, and CG put into the user's own footage or photo (camera tracking, matchmove, compositing over the plate); Voyager tools and delivery.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
+      "absorbedSkills": [
+        "blender-previs-to-photoreal-style-transfer",
+        "cad-to-cinematic-product-animation-blender",
+        "cinematic-car-film-blender-original-score",
+        "composite-3d-object-into-live-action-blender",
+        "fpv-drone-flythrough-blender",
+        "blender-looks",
+        "blender-sets",
+        "choose-media-model"
+      ],
       "id": "skills/blender"
     },
     {
@@ -95,11 +105,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/brand-kit"
     },
@@ -120,61 +130,61 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/canvas"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.30-nightly.20261029.15108",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/capcut/c499688e16a0d62ffcf9a09063dee5cef0e40893f4231bf655b76057e0d7b658.json",
-        "sha256": "c499688e16a0d62ffcf9a09063dee5cef0e40893f4231bf655b76057e0d7b658",
-        "length": 1235,
+        "target": "skills/capcut/7b1063931192365b0ba203e908e1aa40c3894f8d8a8f66272ec1f294a65d4293.json",
+        "sha256": "7b1063931192365b0ba203e908e1aa40c3894f8d8a8f66272ec1f294a65d4293",
+        "length": 1272,
         "mediaType": "application/json"
       },
       "title": "capcut",
-      "summary": ".",
+      "summary": "Edit social videos and captions in CapCut.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/capcut"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.29",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/cinema-4d/e1f0ab0c03729122d267f35cb1ea4be85243d255dd44c260590e24e8b624f795.json",
-        "sha256": "e1f0ab0c03729122d267f35cb1ea4be85243d255dd44c260590e24e8b624f795",
-        "length": 1584,
+        "target": "skills/cinema-4d/f4aa189b02deae83530f62b3519d47876f78e75424c2879a359963d11a8b07a0.json",
+        "sha256": "f4aa189b02deae83530f62b3519d47876f78e75424c2879a359963d11a8b07a0",
+        "length": 1627,
         "mediaType": "application/json"
       },
       "title": "cinema-4d",
-      "summary": ".",
+      "summary": "Build editable 3D scenes and product animations.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/cinema-4d"
     },
@@ -195,36 +205,36 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/clip-review"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.27+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/comfyui/821cb38c62d3deca123d0cc6e2c7681f7392441f778a1cc3131b7dc5fc13a3dd.json",
-        "sha256": "821cb38c62d3deca123d0cc6e2c7681f7392441f778a1cc3131b7dc5fc13a3dd",
-        "length": 1324,
+        "target": "skills/comfyui/094ee0ab6ceac2885465d8f55cad1df4559f2e5ef4bf61a10759c5e30372f5c9.json",
+        "sha256": "094ee0ab6ceac2885465d8f55cad1df4559f2e5ef4bf61a10759c5e30372f5c9",
+        "length": 1357,
         "mediaType": "application/json"
       },
       "title": "comfyui",
-      "summary": ".",
+      "summary": "Run ComfyUI image and video workflows.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/comfyui"
     },
@@ -245,36 +255,36 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/composition-review"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.12.10",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/computer-use/ad096e8d26253a7e570753a814397b5044301d490798a596169ab01db40fb83f.json",
-        "sha256": "ad096e8d26253a7e570753a814397b5044301d490798a596169ab01db40fb83f",
-        "length": 24939,
+        "target": "skills/computer-use/0995aa9e6b7856ce2cd539e136eb4b57c5478cd7cd9409093fe89ba62ef35ccc.json",
+        "sha256": "0995aa9e6b7856ce2cd539e136eb4b57c5478cd7cd9409093fe89ba62ef35ccc",
+        "length": 25422,
         "mediaType": "application/json"
       },
       "title": "computer-use",
-      "summary": ".",
+      "summary": "Operate apps or websites on screen when asked.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/computer-use"
     },
@@ -295,11 +305,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/conversation-collaboration"
     },
@@ -320,36 +330,36 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/custom-connectors"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.11.30+2",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/davinci-resolve/70ae7a4c12da075d92d6dc723dd9907cb9c01d40613e13c6dddac39183c306af.json",
-        "sha256": "70ae7a4c12da075d92d6dc723dd9907cb9c01d40613e13c6dddac39183c306af",
-        "length": 39134,
+        "target": "skills/davinci-resolve/90934f0fcc5ef5b5e5a64f132dcd7eaf26ba181017d82444e1c053329134a207.json",
+        "sha256": "90934f0fcc5ef5b5e5a64f132dcd7eaf26ba181017d82444e1c053329134a207",
+        "length": 39175,
         "mediaType": "application/json"
       },
       "title": "davinci-resolve",
-      "summary": ".",
+      "summary": "Edit, grade, mix and deliver video in Resolve.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/davinci-resolve"
     },
@@ -370,49 +380,49 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/demo-mac"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.27+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/descript/3f6f028fad23c18dc066fbec5f2e89060389456ca495b0ef8cd5608845926521.json",
-        "sha256": "3f6f028fad23c18dc066fbec5f2e89060389456ca495b0ef8cd5608845926521",
-        "length": 382,
+        "target": "skills/descript/d34a2e60150a8c61a7db5c7743d9ef1ddb9cd0a0e5d8b132c2295edb4c371137.json",
+        "sha256": "d34a2e60150a8c61a7db5c7743d9ef1ddb9cd0a0e5d8b132c2295edb4c371137",
+        "length": 419,
         "mediaType": "application/json"
       },
       "title": "descript",
-      "summary": ".",
+      "summary": "Edit recordings by transcript in Descript.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/descript"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.12.5+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/edit-video/8478f036749d683390df3adf492dde3832b427221ba42ba9fe8a9aa990230538.json",
-        "sha256": "8478f036749d683390df3adf492dde3832b427221ba42ba9fe8a9aa990230538",
-        "length": 51784,
+        "target": "skills/edit-video/500d8658fade90aee155e3a0f9bc7d2f56cfe0626dead9fe4f67d61600a69913.json",
+        "sha256": "500d8658fade90aee155e3a0f9bc7d2f56cfe0626dead9fe4f67d61600a69913",
+        "length": 52534,
         "mediaType": "application/json"
       },
       "title": "edit-video",
@@ -420,111 +430,111 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/edit-video"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.27+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/effectcraft/5b72457ceb02ebb922399bf63f9418de3f492b1fd3f3aae1139e550c6c787f78.json",
-        "sha256": "5b72457ceb02ebb922399bf63f9418de3f492b1fd3f3aae1139e550c6c787f78",
-        "length": 1746,
+        "target": "skills/effectcraft/4dca8270b64918620acb52159bfb6b9a798564c71bacd3253703a87eb5102202.json",
+        "sha256": "4dca8270b64918620acb52159bfb6b9a798564c71bacd3253703a87eb5102202",
+        "length": 1783,
         "mediaType": "application/json"
       },
       "title": "effectcraft",
-      "summary": ".",
+      "summary": "EffectCraft motion and Lottie, when named.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/effectcraft"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.27+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/fframes/378287d7d2f34cb85948f959aae5df83edb09144daebfb69e2bba69ef19e87c7.json",
-        "sha256": "378287d7d2f34cb85948f959aae5df83edb09144daebfb69e2bba69ef19e87c7",
-        "length": 1740,
+        "target": "skills/fframes/f03f034cdefe97ddea109dfdae32ed1403fcd8c152d4efd92f0af89940b6e71f.json",
+        "sha256": "f03f034cdefe97ddea109dfdae32ed1403fcd8c152d4efd92f0af89940b6e71f",
+        "length": 1791,
         "mediaType": "application/json"
       },
       "title": "fframes",
-      "summary": ".",
+      "summary": "Render code-driven videos with Rust and SVG, when named.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/fframes"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.11.16",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/figma/331325e7eaec654b13b85e02359ab15e1cb11bc71f6fa34829d34e03195e227f.json",
-        "sha256": "331325e7eaec654b13b85e02359ab15e1cb11bc71f6fa34829d34e03195e227f",
-        "length": 142851,
+        "target": "skills/figma/2015d627af01b9c5862e6b66e21a2245b17f008d0c84fa402f9d284795b09a44.json",
+        "sha256": "2015d627af01b9c5862e6b66e21a2245b17f008d0c84fa402f9d284795b09a44",
+        "length": 142882,
         "mediaType": "application/json"
       },
       "title": "figma",
-      "summary": ".",
+      "summary": "Get designs and assets out of Figma.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/figma"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.29",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/final-cut-pro/a6b67742054f6c5d839e437f3252797201527120848f28c91b1976e1f83a8485.json",
-        "sha256": "a6b67742054f6c5d839e437f3252797201527120848f28c91b1976e1f83a8485",
-        "length": 11163,
+        "target": "skills/final-cut-pro/e7347be981651e6ef3b2a0d31c28e574ed0e730cbef93fc6899762857482a2e3.json",
+        "sha256": "e7347be981651e6ef3b2a0d31c28e574ed0e730cbef93fc6899762857482a2e3",
+        "length": 11193,
         "mediaType": "application/json"
       },
       "title": "final-cut-pro",
-      "summary": ".",
+      "summary": "FCPXML timelines for Final Cut Pro.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/final-cut-pro"
     },
@@ -545,11 +555,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/frameio"
     },
@@ -570,36 +580,36 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/gpu-machines"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.29",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/houdini/16b657828e304921a6ebc638cc65bc4d8091e288375aeffe71fbef5ad47c446a.json",
-        "sha256": "16b657828e304921a6ebc638cc65bc4d8091e288375aeffe71fbef5ad47c446a",
-        "length": 1643,
+        "target": "skills/houdini/d1283ab7de7ea1ac7710de135e7638ddb620a9859d8ca9e87b69e9865fb36fcf.json",
+        "sha256": "d1283ab7de7ea1ac7710de135e7638ddb620a9859d8ca9e87b69e9865fb36fcf",
+        "length": 1675,
         "mediaType": "application/json"
       },
       "title": "houdini",
-      "summary": ".",
+      "summary": "Procedural 3D and effects in Houdini.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/houdini"
     },
@@ -620,86 +630,86 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/hum-to-music"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.11.2+3",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/hyperframes/554a43b931bb1cb2296ed191c4b2c21376906ce7893b09b5a5f8861711abd904.json",
-        "sha256": "554a43b931bb1cb2296ed191c4b2c21376906ce7893b09b5a5f8861711abd904",
-        "length": 10572,
+        "target": "skills/hyperframes/65bf6dddd28d35d214339a44405f25a89a931dc7c7a96bca44d557713cd36d88.json",
+        "sha256": "65bf6dddd28d35d214339a44405f25a89a931dc7c7a96bca44d557713cd36d88",
+        "length": 10617,
         "mediaType": "application/json"
       },
       "title": "hyperframes",
-      "summary": ".",
+      "summary": "Animate typography and graphics with HTML and CSS.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/hyperframes"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.11.7+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/illustrator/fd5683fbdfbdeabe04ece120283fa585fe9ffa1f29d8950cdcc2b80695e07cc4.json",
-        "sha256": "fd5683fbdfbdeabe04ece120283fa585fe9ffa1f29d8950cdcc2b80695e07cc4",
-        "length": 1443,
+        "target": "skills/illustrator/892254b6cf530adb955dacdf30f38bfb9707a5f6442b49faa22c17b93f459408.json",
+        "sha256": "892254b6cf530adb955dacdf30f38bfb9707a5f6442b49faa22c17b93f459408",
+        "length": 1480,
         "mediaType": "application/json"
       },
       "title": "illustrator",
-      "summary": ".",
+      "summary": "Vector artwork and layouts in Illustrator.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/illustrator"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.11.12",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/instagram-edits/2a9f5035653f0230b3056302fbfe296f0867d1b5f941083c8aecc303bcf1d3e7.json",
-        "sha256": "2a9f5035653f0230b3056302fbfe296f0867d1b5f941083c8aecc303bcf1d3e7",
-        "length": 11469,
+        "target": "skills/instagram-edits/e40f77a18b9e5dd8ef151e0e01a9d1626ad20c5076536ffa4c4d103c464bf29f.json",
+        "sha256": "e40f77a18b9e5dd8ef151e0e01a9d1626ad20c5076536ffa4c4d103c464bf29f",
+        "length": 11505,
         "mediaType": "application/json"
       },
       "title": "instagram-edits",
-      "summary": ".",
+      "summary": "Finish and post reels in Instagram Edits.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/instagram-edits"
     },
@@ -720,49 +730,49 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/library-brand"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.27+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/lightcraft/83d7905c7badf8bdf1408ae756281c44125620621facbb8f9f8836015f9c8e23.json",
-        "sha256": "83d7905c7badf8bdf1408ae756281c44125620621facbb8f9f8836015f9c8e23",
-        "length": 1766,
+        "target": "skills/lightcraft/2cdcff2b7070906d998e61563a6953d1342688aa27c3c39a843c66d3f7d4ba83.json",
+        "sha256": "2cdcff2b7070906d998e61563a6953d1342688aa27c3c39a843c66d3f7d4ba83",
+        "length": 1802,
         "mediaType": "application/json"
       },
       "title": "lightcraft",
-      "summary": ".",
+      "summary": "LightCraft raw photo batches, when named.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/lightcraft"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.12.10",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/make-ai-video/63f2a603e77c4308edfd4cf8cd70ab68428da4800b852d7dc8bb4f2841e5e2f3.json",
-        "sha256": "63f2a603e77c4308edfd4cf8cd70ab68428da4800b852d7dc8bb4f2841e5e2f3",
-        "length": 72360,
+        "target": "skills/make-ai-video/ebd037e9eab689d413f115eb73064433dcfb6cf35e13b88509e44f0bb14c44a0.json",
+        "sha256": "ebd037e9eab689d413f115eb73064433dcfb6cf35e13b88509e44f0bb14c44a0",
+        "length": 72537,
         "mediaType": "application/json"
       },
       "title": "make-ai-video",
@@ -770,12 +780,15 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
+      "absorbedSkills": [
+        "choose-media-model"
+      ],
       "id": "skills/make-ai-video"
     },
     {
@@ -795,11 +808,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "absorbedSkills": [
         "talking-character-launch-video"
@@ -823,11 +836,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/make-deck"
     },
@@ -848,11 +861,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "absorbedSkills": [
         "make-web-game",
@@ -862,14 +875,14 @@
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.12.10",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/make-image/4429d9f9e3e43f7cf02aa8060b7e4e21b86b10485071f69e08f1ffe91961586a.json",
-        "sha256": "4429d9f9e3e43f7cf02aa8060b7e4e21b86b10485071f69e08f1ffe91961586a",
-        "length": 40710,
+        "target": "skills/make-image/690e0bd108e145a626f7144e09172f1a92cf699cd7961a525e91cce5c8ba7ab3.json",
+        "sha256": "690e0bd108e145a626f7144e09172f1a92cf699cd7961a525e91cce5c8ba7ab3",
+        "length": 40732,
         "mediaType": "application/json"
       },
       "title": "make-image",
@@ -877,12 +890,15 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
+      "absorbedSkills": [
+        "choose-media-model"
+      ],
       "id": "skills/make-image"
     },
     {
@@ -902,11 +918,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/make-motion-graphics"
     },
@@ -927,11 +943,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "absorbedSkills": [
         "critique-track",
@@ -957,11 +973,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/make-product-demo"
     },
@@ -982,11 +998,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/make-social-loop"
     },
@@ -1007,11 +1023,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "absorbedSkills": [
         "choose-media-model"
@@ -1035,36 +1051,36 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/make-static-graphic"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.29",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/manim/e4b8f24eceeb841dcc752c8d608ac3c59383e7ad13e5b7ff27820b22e0b63814.json",
-        "sha256": "e4b8f24eceeb841dcc752c8d608ac3c59383e7ad13e5b7ff27820b22e0b63814",
-        "length": 3247,
+        "target": "skills/manim/7af468e12accb632cd35d584bb49ab003924baef543c160223d2e73635ebe6a8.json",
+        "sha256": "7af468e12accb632cd35d584bb49ab003924baef543c160223d2e73635ebe6a8",
+        "length": 3282,
         "mediaType": "application/json"
       },
       "title": "manim",
-      "summary": ".",
+      "summary": "Animate equations and diagrams in Manim.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/manim"
     },
@@ -1085,36 +1101,36 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/mini-flows"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.27+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/mirage-tesseract/be77f77859e6b9f480ab2835b30f72c613eed287c704d112025c82e5c7b1b67c.json",
-        "sha256": "be77f77859e6b9f480ab2835b30f72c613eed287c704d112025c82e5c7b1b67c",
-        "length": 1768,
+        "target": "skills/mirage-tesseract/6a4624f1c4ba6c48c02564b1e2cc28ef78234e8aceca66c76967694ae3086bb9.json",
+        "sha256": "6a4624f1c4ba6c48c02564b1e2cc28ef78234e8aceca66c76967694ae3086bb9",
+        "length": 1796,
         "mediaType": "application/json"
       },
       "title": "mirage-tesseract",
-      "summary": ".",
+      "summary": "Mirage Tesseract .tsrct projects.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/mirage-tesseract"
     },
@@ -1135,136 +1151,136 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/model-router"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.27+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/obs-studio/fc0802fb45c0d5c15c217c20ea09301de0b0b326f13a3542ccc1c31fb8ca80f9.json",
-        "sha256": "fc0802fb45c0d5c15c217c20ea09301de0b0b326f13a3542ccc1c31fb8ca80f9",
-        "length": 363,
+        "target": "skills/obs-studio/d311c0916c97eada00e09f417c4dc15711ebe9123dd9e9a752e13a96e06d52a7.json",
+        "sha256": "d311c0916c97eada00e09f417c4dc15711ebe9123dd9e9a752e13a96e06d52a7",
+        "length": 391,
         "mediaType": "application/json"
       },
       "title": "obs-studio",
-      "summary": ".",
+      "summary": "Record or stream with OBS Studio.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/obs-studio"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.27+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/photocraft/34745b8f1538ef1523edc39f76a3b9715f026be58be7d8e4c561d6cf1dfa0248.json",
-        "sha256": "34745b8f1538ef1523edc39f76a3b9715f026be58be7d8e4c561d6cf1dfa0248",
-        "length": 2001,
+        "target": "skills/photocraft/e2200a033c48076da0e85b5458bac4990c12ed152fd465024a2aadb83b789def.json",
+        "sha256": "e2200a033c48076da0e85b5458bac4990c12ed152fd465024a2aadb83b789def",
+        "length": 2037,
         "mediaType": "application/json"
       },
       "title": "photocraft",
-      "summary": ".",
+      "summary": "PhotoCraft layered PSD edits, when named.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/photocraft"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.27+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/photoshop/4e1430c8d4473ec02a7c88b00f24312b5ca81719e039b352af6a834b0a4f5a2c.json",
-        "sha256": "4e1430c8d4473ec02a7c88b00f24312b5ca81719e039b352af6a834b0a4f5a2c",
-        "length": 1466,
+        "target": "skills/photoshop/84a340186ba57ebdcaba207d522cf29ce34f81d8f6aee0806cbc5d7b53d7b24a.json",
+        "sha256": "84a340186ba57ebdcaba207d522cf29ce34f81d8f6aee0806cbc5d7b53d7b24a",
+        "length": 1498,
         "mediaType": "application/json"
       },
       "title": "photoshop",
-      "summary": ".",
+      "summary": "Layered image documents in Photoshop.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/photoshop"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.11.12",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/pixellab/e6bf7fb377b9d214d105aaaf620f5821e69d1baf338d00e131eb470b2e70d4c8.json",
-        "sha256": "e6bf7fb377b9d214d105aaaf620f5821e69d1baf338d00e131eb470b2e70d4c8",
-        "length": 1237,
+        "target": "skills/pixellab/f36cf1bfe079ff38dd881e5ba41a6e5acce6dd3316ae34f4f29a9ad8c9c41f73.json",
+        "sha256": "f36cf1bfe079ff38dd881e5ba41a6e5acce6dd3316ae34f4f29a9ad8c9c41f73",
+        "length": 1275,
         "mediaType": "application/json"
       },
       "title": "pixellab",
-      "summary": ".",
+      "summary": "Pixel-art sprites and tilesets in PixelLab.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/pixellab"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.11.30+2",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/premiere-pro/7fce6b02cde853dfc86f4380b5b56b470711fec382b97df8090644f1cc73ebcf.json",
-        "sha256": "7fce6b02cde853dfc86f4380b5b56b470711fec382b97df8090644f1cc73ebcf",
-        "length": 1869,
+        "target": "skills/premiere-pro/e6396bbae5c03fd2b0d115f219aa9cad365d47eafaa6855bef30bee674d13100.json",
+        "sha256": "e6396bbae5c03fd2b0d115f219aa9cad365d47eafaa6855bef30bee674d13100",
+        "length": 1899,
         "mediaType": "application/json"
       },
       "title": "premiere-pro",
-      "summary": ".",
+      "summary": "Edit footage in a Premiere project.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/premiere-pro"
     },
@@ -1285,11 +1301,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "absorbedSkills": [
         "publish-to-itch"
@@ -1313,36 +1329,36 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/publish-video"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.29",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/reaper/ac4fd1badcdb2b57d8a67b41c974393f14b4080c4be4bec023d53527b027b232.json",
-        "sha256": "ac4fd1badcdb2b57d8a67b41c974393f14b4080c4be4bec023d53527b027b232",
-        "length": 1663,
+        "target": "skills/reaper/50166200f577e5db838311d7eb70c85c35e1a35c7e8a043ec09b26b47a727b7e.json",
+        "sha256": "50166200f577e5db838311d7eb70c85c35e1a35c7e8a043ec09b26b47a727b7e",
+        "length": 1690,
         "mediaType": "application/json"
       },
       "title": "reaper",
-      "summary": ".",
+      "summary": "Arrange and mix audio in REAPER.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/reaper"
     },
@@ -1363,36 +1379,36 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/remotion"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.11.17-nightly.20261116.21115",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/roblox-studio/7a38121669a2b88a0119574b3860be9da57891b2dd53140573c26ed28e11b49b.json",
-        "sha256": "7a38121669a2b88a0119574b3860be9da57891b2dd53140573c26ed28e11b49b",
-        "length": 5839,
+        "target": "skills/roblox-studio/c0a55ae1038c4e80a6207f3169448d770276de95a0777ccefffb42f588bb78e8.json",
+        "sha256": "c0a55ae1038c4e80a6207f3169448d770276de95a0777ccefffb42f588bb78e8",
+        "length": 5870,
         "mediaType": "application/json"
       },
       "title": "roblox-studio",
-      "summary": ".",
+      "summary": "Build Roblox games and their assets.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/roblox-studio"
     },
@@ -1413,11 +1429,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/room-to-video"
     },
@@ -1438,11 +1454,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/sample-voice"
     },
@@ -1463,86 +1479,86 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/screen-capture"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.11.10+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/unity-engine/af4d71ee10061dc94cbfa08d1305330982047236e4eb2313074003b192f848d4.json",
-        "sha256": "af4d71ee10061dc94cbfa08d1305330982047236e4eb2313074003b192f848d4",
-        "length": 3115,
+        "target": "skills/unity-engine/ef1e40efb0c86d58f619384c55f64ba7f24edad1efdd2481fd6a660beb2296cb.json",
+        "sha256": "ef1e40efb0c86d58f619384c55f64ba7f24edad1efdd2481fd6a660beb2296cb",
+        "length": 3128,
         "mediaType": "application/json"
       },
       "title": "unity-engine",
-      "summary": ".",
+      "summary": "Build Unity games.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/unity-engine"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.11.10+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/unreal-engine/312e3e502d94a230aaf78987b734d14572b9d28607d72b29cddd6313fd14a1ab.json",
-        "sha256": "312e3e502d94a230aaf78987b734d14572b9d28607d72b29cddd6313fd14a1ab",
-        "length": 3051,
+        "target": "skills/unreal-engine/e1bac96d176b0eced294583b52caea91dc24eeeb0abe606dccb6f1cb13723917.json",
+        "sha256": "e1bac96d176b0eced294583b52caea91dc24eeeb0abe606dccb6f1cb13723917",
+        "length": 3084,
         "mediaType": "application/json"
       },
       "title": "unreal-engine",
-      "summary": ".",
+      "summary": "Unreal Engine projects and cinematics.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/unreal-engine"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.10.27+1",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/vectorcraft/b5bd9aadaabc8010f34762444e67686d8876325365929569e40f6a4c3c3f6ed5.json",
-        "sha256": "b5bd9aadaabc8010f34762444e67686d8876325365929569e40f6a4c3c3f6ed5",
-        "length": 1659,
+        "target": "skills/vectorcraft/4f71d0c425eb2e8588ece8344aae934e4e698fd46a681495b4213f08637fea09.json",
+        "sha256": "4f71d0c425eb2e8588ece8344aae934e4e698fd46a681495b4213f08637fea09",
+        "length": 1693,
         "mediaType": "application/json"
       },
       "title": "vectorcraft",
-      "summary": ".",
+      "summary": "VectorCraft vector artwork, when named.",
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/vectorcraft"
     },
@@ -1563,11 +1579,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/video-styles"
     },
@@ -1588,24 +1604,24 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/vmo"
     },
     {
       "revision": 1,
-      "minVoyagerVersion": "2026.12.10",
+      "minVoyagerVersion": "2026.12.11",
       "requiredCapabilities": [],
       "dependencies": [],
       "suggestedSkills": [],
       "payload": {
-        "target": "skills/voiceover/33da054fde646d3c264624beeb09accfb9cc3995121017e103760240b4e595f9.json",
-        "sha256": "33da054fde646d3c264624beeb09accfb9cc3995121017e103760240b4e595f9",
-        "length": 60174,
+        "target": "skills/voiceover/2b6f65b3617efb2de3ed1b9f7b8bdb466cc7ab75fd2cf7ed335d5868abbe4626.json",
+        "sha256": "2b6f65b3617efb2de3ed1b9f7b8bdb466cc7ab75fd2cf7ed335d5868abbe4626",
+        "length": 67421,
         "mediaType": "application/json"
       },
       "title": "voiceover",
@@ -1613,12 +1629,15 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
+      "absorbedSkills": [
+        "choose-media-model"
+      ],
       "id": "skills/voiceover"
     },
     {
@@ -1638,11 +1657,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/voyager-setup"
     },
@@ -1663,11 +1682,11 @@
       "tags": [],
       "outcomes": [],
       "prerequisites": [],
-      "sourceCommit": "abda5b2528928ad3f3e8c72bb90234e47ba9bc8d",
+      "sourceCommit": "45405d230d0d689acf5ac9efc1f4b28a0740a8c1",
       "testedAgainst": [
         "0.1.0"
       ],
-      "publishedAt": "2026-12-10T22:52:56.723Z",
+      "publishedAt": "2026-12-11T03:52:08.752Z",
       "kind": "skill",
       "id": "skills/widgets"
     }

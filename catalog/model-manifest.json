@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T23:50:00Z",
+  "updatedAt": "2026-12-12T02:15:00Z",
   "compatibility": [
     {
       "driver": "codex",
@@ -946,5 +946,8 @@
         }
       ]
     }
+  },
+  "managedCodex": {
+    "releases": []
   }
 }

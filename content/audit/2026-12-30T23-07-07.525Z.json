@@ -1,0 +1,21 @@
+{
+  "action": "refresh",
+  "refs": [],
+  "evidence": "",
+  "reason": "",
+  "override": null,
+  "actor": "jhh3",
+  "sourceRun": "52841196311",
+  "catalogs": [
+    {
+      "namespace": "skills",
+      "sequence": 590,
+      "revisions": 1070
+    },
+    {
+      "namespace": "techniques",
+      "sequence": 590,
+      "revisions": 141
+    }
+  ]
+}
